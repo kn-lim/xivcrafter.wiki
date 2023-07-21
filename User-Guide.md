@@ -178,7 +178,7 @@ Since the `recipes` key is a JSON array, you can add additional recipes:
     {
       "name": "my impressive craft",
       "food": "", // leave blank if not needed
-      "food_duration": 30, // can be 30, 40 or 45 depending on food buffs
+      "food_duration": 40, // can be 30, 40 or 45 depending on food buffs
       "potion": "", // leave blank if not needed
       "macro1": "1",
       "macro1_duration": 35,
@@ -231,3 +231,16 @@ Using the above examples, this would be the contents of `$HOME/.xivcrafter.json`
   ]
 }
 ```
+
+# Prepping FFXIV
+
+In order for XIVCrafter to work properly:
+
+1. **Make sure you are not near anything that can be interacted with.**
+    - This is important to make sure you don't accidentally target something else and thus being unable to craft.
+2. **Open the Crafting Log and select the item you want to craft with XIVCrafter.**
+3. **To ensure your character is in the correct state, start and then cancel the craft without any additional inputs.**
+    - Press the **Synthesize** button in the Crafting Log window. When the Synthesize window appears, press the **Quit** button.
+
+Once that is done, press the **Start/Pause XIVCrafter** hotkey to start XIVCrafter.
+
