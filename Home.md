@@ -8,9 +8,9 @@ For a detailed guide on using XIVCrafter, go to the [User Guide](https://github.
 
 ## v0.3.0 Roadmap
 
-- [ ] Add UI using [bubbletea](https://github.com/charmbracelet/bubbletea)
-- [ ] Add crafter functionality and tie it to UI
-- [ ] Allow list of recipes to craft
+- [x] Add UI using [bubbletea](https://github.com/charmbracelet/bubbletea)
+- [x] Add crafter functionality and tie it to UI
+- [x] Allow list of recipes to craft
 - [ ] Add and edit the list of recipes while running XIVCrafter
 
 ***
