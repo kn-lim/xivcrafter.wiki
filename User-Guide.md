@@ -25,14 +25,14 @@ This is the default config file created in `$HOME/.xivcrafter.json` whenever you
 }
 ```
 
-**XIVCrafter Settings**:
+### XIVCrafter Settings:
 
 - `start_pause`: XIVCrafter hotkey to **start or pause the program**
 - `stop`: XIVCrafter hotkey to **stop the program**
 - `confirm`: FFXIV hotkey for the **confirm** action
 - `cancel`: FFXIV hotkey for the **cancel** action
 
-**Recipes**:
+### Recipes:
 
 - `recipes`: JSON array of settings representing a crafting recipe in FFXIV
   - `name`: Name of the crafting recipe
@@ -55,6 +55,8 @@ This is the default config file created in `$HOME/.xivcrafter.json` whenever you
   - `macro3_duration`: Duration the **third crafting macro** (seconds)
 
 ## Accepted Keys
+
+**NOTE**: `""` is valid and indicates an unused hotkey. Only fields marked with _OPTIONAL_ in the [Recipes](https://github.com/kn-lim/xivcrafter/wiki/User-Guide#recipes) section will accept `""`.
 
 ### Alphanumerical Keys
 
