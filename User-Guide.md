@@ -25,14 +25,14 @@ This is the default config file created in `$HOME/.xivcrafter.json` whenever you
 }
 ```
 
-### XIVCrafter Settings:
+## XIVCrafter Settings
 
 - `start_pause`: XIVCrafter hotkey to **start or pause the program**
 - `stop`: XIVCrafter hotkey to **stop the program**
 - `confirm`: FFXIV hotkey for the **confirm** action
 - `cancel`: FFXIV hotkey for the **cancel** action
 
-### Recipes:
+## Recipes
 
 - `recipes`: JSON array of settings representing a crafting recipe in FFXIV
   - `name`: Name of the crafting recipe
