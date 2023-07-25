@@ -2,6 +2,8 @@
 
 This is the default config file created in `$HOME/.xivcrafter.json` whenever you launch XIVCrafter for the first time. 
 
+You can follow the on-screen prompts to fill out the config or you can manually edit the file in a text editor.
+
 ```json
 {
   "start_pause": "",
@@ -40,7 +42,6 @@ This is the default config file created in `$HOME/.xivcrafter.json` whenever you
     - Leave as `""` if no food is needed
   - `food_duration`: How long the food will last (minutes)
     - Default: `30` minutes
-    - Should be either 30, 40 or 45 minutes depending on whether food buffs are used
   - `potion`: _OPTIONAL_ FFXIV hotkey for the **potion** item to use
     - Leave as `""` if no potion is needed
     - The default length of the potion is `15` minutes
@@ -53,6 +54,16 @@ This is the default config file created in `$HOME/.xivcrafter.json` whenever you
   - `macro3`: _OPTIONAL_ FFXIV hotkey for the **third crafting macro**
     - Leave as `""` if no third crafting macro is needed
   - `macro3_duration`: Duration the **third crafting macro** (seconds)
+
+## Validating Config
+
+- `start_pause`, `stop`, `confirm`, `cancel` and all the hotkeys in a recipe must be unique
+  - Recipes can share hotkeys with each other
+- `food_duration` must be either `30`, `40`, or `45` depending on whether food buffs are used
+- `macro1` must be filled for the recipe to be valid
+  - `macro2` and `macro3` can be left as `""` if there is no need for a second or third crafting macro.
+- The duration for the recipe macros must be greater than `0`
+  - Can leave as `1` if the macro isn't being used
 
 ## Accepted Keys
 
