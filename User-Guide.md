@@ -59,9 +59,10 @@ You can follow the on-screen prompts to fill out the config or you can manually 
 
 - `start_pause`, `stop`, `confirm`, `cancel` and all the hotkeys in a recipe must be unique
   - Recipes can share hotkeys with each other
+- `food` and `potion` can be left as `""` if there is no need for a food or potion buff for the recipe
 - `food_duration` must be either `30`, `40`, or `45` depending on whether food buffs are used
 - `macro1` must be filled for the recipe to be valid
-  - `macro2` and `macro3` can be left as `""` if there is no need for a second or third crafting macro.
+  - `macro2` and `macro3` can be left as `""` if there is no need for a second or third crafting macro
 - The duration for the recipe macros must be greater than `0`
   - Can leave as `1` if the macro isn't being used
 
