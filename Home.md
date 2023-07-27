@@ -10,15 +10,9 @@ For a detailed guide on using XIVCrafter, go to the [User Guide](https://github.
 
 XIVCrafter uses a JSON file to hold information on hotkeys and crafting recipes. Once you get XIVCrafter to the crafting section of the app, it will create a global keyboard hook, so that when the user presses the **Start/Pause** hotkey, XIVCrafter will detect that keypress and start the crafting process.
 
-This was made to help automate a tedious task and to learn Go. If there's any improvements I can make to the code, please submit an [Issue](https://github.com/kn-lim/xivcrafter/issues) about it.
+When launching XIVCrafter for the first time, it will prompt you to fill out the settings.
 
-## v0.3.0 Roadmap
-
-- [x] Add UI using [bubbletea](https://github.com/charmbracelet/bubbletea)
-- [x] Add crafter functionality and tie it to UI
-- [x] Allow list of recipes to craft
-- [x] Add and edit the list of recipes while running XIVCrafter
-- [ ] Fix UI to ensure everything looks great
+This was made to help automate a tedious task and to learn Go. If there's any improvements I can make to the code, please tell me by submitting an [Issue](https://github.com/kn-lim/xivcrafter/issues) about it. Thanks!
 
 ***
 
