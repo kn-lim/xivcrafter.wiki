@@ -123,7 +123,7 @@ You can follow the on-screen prompts to fill out the config or you can manually 
 
 `confirm` and `cancel` is found in **System** > **Keybind** > **System**.
 
-![keybinds](https://raw.githubusercontent.com/kn-lim/kn-lim-repo/main/xivcrafter/keybinds.png)
+![keybinds](https://raw.githubusercontent.com/kn-lim/kn-lim/main/xivcrafter/keybinds.png)
 
 In the above example:
 
@@ -147,7 +147,7 @@ Therefore, if we set the `start_pause` hotkey to `t` and `stop` to `s`, the conf
 
 Let's say this is your hotbar for your culinarian.
 
-![hotbar](https://raw.githubusercontent.com/kn-lim/kn-lim-repo/main/xivcrafter/hotbar.png)
+![hotbar](https://raw.githubusercontent.com/kn-lim/kn-lim/main/xivcrafter/hotbar.png)
 
 As you can see, we have the food on the `1` key, the potion on the `2` key and the two crafting macros on `3` and `4`. 
 
