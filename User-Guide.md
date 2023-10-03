@@ -68,6 +68,8 @@ You can follow the on-screen prompts to fill out the config or you can manually 
 
 ## Accepted Keys
 
+**NOTE**: Any key with `**` is not detected by the gohook package. Avoid using these keys as the `start_pause` and `stop` hotkeys.
+
 **NOTE**: `""` is valid and indicates an unused hotkey. Only fields marked with _OPTIONAL_ in the Recipes section will accept `""`.
 
 ### Alphanumerical Keys
@@ -81,7 +83,7 @@ You can follow the on-screen prompts to fill out the config or you can manually 
 
 ### Special Keys
 
-- `backspace`
+- `backspace`**
 - `delete`
 - `enter`
 - `tab`
@@ -91,21 +93,21 @@ You can follow the on-screen prompts to fill out the config or you can manually 
 - `down`
 - `right`
 - `left`
-- `home`
-- `end`
-- `pageup`
-- `pagedown`
+- `home`**
+- `end`**
+- `pageup`**
+- `pagedown`**
 
 ### Modifier Keys
 
-- `right_shift`
 - `left_shift`
-- `right_ctrl`
+- `right_shift`
 - `left_ctrl`
-- `right_alt`
+- `right_ctrl`**
 - `left_alt`
-- `right_super`
+- `right_alt`
 - `left_super`
+- `right_super`
 
 ### Number Pad Keys
 
