@@ -2,6 +2,10 @@
 
 XIVCrafter is a CLI application written in Go that automatically activates multiple crafting macros while refreshing food and potion buffs.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kn-lim/kn-lim/main/xivcrafter/xivcrafter_ui.gif"></img>
+</p>
+
 _Use this tool at your own risk._
 
 For a detailed guide on using XIVCrafter, go to the [User Guide](https://github.com/kn-lim/xivcrafter/wiki/User-Guide).
